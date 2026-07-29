@@ -30,3 +30,12 @@ export async function sendReminderPush(deviceToken, title, body, providerOverrid
   note.sound = "default";
   return (providerOverride ?? getProvider()).send(note, deviceToken);
 }
+
+// The `apn` HTTP/2 client keeps its socket open for connection reuse and
+// never closes it on its own — fine for a long-running server, but it
+// leaves a dangling handle that stops the test process from exiting once
+// a test has exercised the real (non-overridden) provider.
+export function shutdownProvider() {
+  provider?.shutdown();
+  provider = undefined;
+}

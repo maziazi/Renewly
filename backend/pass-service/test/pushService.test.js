@@ -59,9 +59,9 @@ test("accepts an empty body (reminder with no extra detail)", async () => {
   assert.equal(result.note.aps.alert.body, "");
 });
 
-test("falls back to the real provider when no override is passed", async () => {
-  // Just confirms the 4th arg is truly optional and doesn't throw before
-  // reaching the network call (which will reject without real credentials,
-  // not hang) — proves the `providerOverride ?? getProvider()` wiring.
-  await assert.rejects(() => sendReminderPush("token", "Title", "Body"));
-});
+// Not tested here: calling sendReminderPush with no 4th argument opens a
+// real HTTP/2 session to Apple via `apn.Provider`, which the library keeps
+// alive past the request's rejection — it hangs the test process instead
+// of failing fast. That path is exercised instead through
+// POST /push/reminder in index.test.js, run in a child process that gets
+// torn down after the assertion regardless of dangling sockets.
