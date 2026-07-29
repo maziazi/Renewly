@@ -47,8 +47,24 @@ struct ItemListView: View {
                             Section {
                                 ForEach(group.items) { item in
                                     NavigationLink(value: item) {
-                                        ItemCard(item: item)
+                                        // Urgent needs attention, so it stays
+                                        // full-size. Lower tiers can hold many
+                                        // items at once, so they compress into
+                                        // dense rows instead — a fixed card
+                                        // size for every tier would either
+                                        // waste space here or feel cramped there.
+                                        if group.level == .urgent {
+                                            ItemCard(item: item)
+                                        } else {
+                                            ItemRowCompact(item: item)
+                                        }
                                     }
+                                    .listRowInsets(EdgeInsets(
+                                        top: group.level == .urgent ? 6 : 3,
+                                        leading: 16,
+                                        bottom: group.level == .urgent ? 6 : 3,
+                                        trailing: 16
+                                    ))
                                     .listRowBackground(Color.clear)
                                     .listRowSeparator(.hidden)
                                     .swipeActions(edge: .trailing) {
@@ -65,6 +81,7 @@ struct ItemListView: View {
                         }
                     }
                     .listStyle(.plain)
+                    .environment(\.defaultMinListRowHeight, 0)
                     .scrollContentBackground(.hidden)
                     .background(Theme.background)
                     .refreshable { await viewModel.load() }
