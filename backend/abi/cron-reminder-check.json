@@ -1,0 +1,34 @@
+{
+  "id": "rw-cron-reminder-check",
+  "_comment": "Runs daily at 07:00. Compares every active item's due_date against ITS category's declared days_before array — the schedule is per-category data, not a single hardcoded threshold for the whole app.",
+  "resource": "cron-reminder-check",
+  "trigger": {
+    "type": "CRON",
+    "schedule": "0 7 * * *"
+  },
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "sql_query": {
+        "query": "SELECT ti.id, ti.title, ti.due_date, (ti.due_date - CURRENT_DATE) AS days_remaining FROM trackable_items ti JOIN reminder_schedules rs ON ti.category_id = rs.category_id WHERE ti.status = 'active' AND (ti.due_date - CURRENT_DATE) = ANY(rs.days_before)",
+        "parameters": []
+      },
+      "webhook_dispatch": {
+        "url": "$ENV.DISCORD_WEBHOOK_URL",
+        "template": "⏰ {{title}} jatuh tempo dalam {{days_remaining}} hari"
+      },
+      "main_returnable": true
+    },
+    {
+      "id": 2,
+      "mode": "QUERY",
+      "_comment": "Log the notification to Mongo so tomorrow's cron run doesn't resend the same threshold",
+      "mongo_query": {
+        "collection": "notification_log",
+        "action": "INSERT",
+        "parameters": ["item_id", "threshold_day", "sent_at", "channel"]
+      }
+    }
+  ]
+}

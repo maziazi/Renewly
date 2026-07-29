@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct RenewlyApp: App {
+    @State private var authService = AuthService()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environment(authService)
         }
     }
 }

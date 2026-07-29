@@ -1,0 +1,30 @@
+{
+  "id": "rw-auth-signin",
+  "_comment": "Log in an existing user, return JWT",
+  "resource": "auth-signin",
+  "tokenize": {
+    "type": "JWT",
+    "algorithm": "HS256",
+    "custom_claim_fields": ["id"],
+    "encryption_key": "$ENV.JWT_SECRET_KEY",
+    "property_name": "token",
+    "expiration": 86400
+  },
+  "returnables": ["id", "email", "token"],
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "email": { "type": "EMAIL" } }, "min_length": 5, "max_length": 255 },
+        { "field": { "password": { "type": "STRING" } }, "min_length": 8, "max_length": 255 }
+      ],
+      "sql_query": {
+        "query": "SELECT id, email, password FROM users WHERE email = $1",
+        "parameters": ["email"]
+      },
+      "verify_hashables": [{ "property": "password", "algorithm": "BCRYPT" }],
+      "main_returnable": true
+    }
+  ]
+}

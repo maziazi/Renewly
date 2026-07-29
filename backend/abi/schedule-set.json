@@ -1,0 +1,20 @@
+{
+  "id": "rw-schedule-set",
+  "_comment": "The declarative core of Renewly: a user redefines a category's reminder thresholds as data, without any code change or redeploy.",
+  "resource": "schedule-set",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "category_id": { "type": "STRING" } }, "min_length": 1, "max_length": 64 },
+        { "field": { "days_before": { "type": "ARRAY" } } }
+      ],
+      "sql_query": {
+        "query": "INSERT INTO reminder_schedules (category_id, days_before) VALUES ($1, $2) ON CONFLICT (category_id) DO UPDATE SET days_before = $2 RETURNING category_id, days_before",
+        "parameters": ["category_id", "days_before"]
+      },
+      "main_returnable": true
+    }
+  ]
+}

@@ -6,277 +6,710 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		09AD317A19741EC4097B5507 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C120936C82DF75E9EC031FC /* AuthService.swift */; };
+		0D199C4A6BADB62FC7BE4231 /* ScheduleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63E8C9E80C35DFDC1E611FC /* ScheduleView.swift */; };
+		166305C8EE1826C1B9E90CF9 /* RenewlyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74B29A69A2784DC9DF334D43 /* RenewlyUITests.swift */; };
+		16B78C5708A66F94E6EA69F1 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3871816ABFC3969A073524 /* Theme.swift */; };
+		20331F2D1D710D6F4562B4D0 /* ItemListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E73B9EDE600DC52731DDED /* ItemListViewModelTests.swift */; };
+		232933204E77B1F9FCE94B18 /* ItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C0BA2C362EA73F7D3F138D1 /* ItemCard.swift */; };
+		23EAD6832664E551B3EE6F69 /* TrackableItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA0F3D07BE3977D0AC45258 /* TrackableItem.swift */; };
+		318840E0A431FA3776F8F8FC /* ScheduleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786DC31F5CF39778ACEA44A7 /* ScheduleViewModel.swift */; };
+		44853A94CE30889D38DE8750 /* UrgencyLevelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A85F87452BAE803E4AB7E49 /* UrgencyLevelTests.swift */; };
+		4BD19090E04C9648DE19617F /* SharedItemStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75F22927D0D1A65BA6671759 /* SharedItemStore.swift */; };
+		4C215CE7C8491BEDCE7A59A6 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68762634AC34F8304D6B1DA3 /* AuthView.swift */; };
+		4D9EA8507D594D58E287B4BF /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFE76EAB44FEC61E9944F095 /* APIError.swift */; };
+		4F13654C25FBD134D0B145A8 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2E7674859AB2E59AE0E734 /* NetworkService.swift */; };
+		5014532861610B63FD30C328 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3871816ABFC3969A073524 /* Theme.swift */; };
+		53DE82F9D14FE50A6502EBAC /* ScheduleViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 630BBFA35EFDD37C6E77AF55 /* ScheduleViewModelTests.swift */; };
+		54F4D4110BF9E126BB960607 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F615740F159CA3F4DA4C9015 /* Assets.xcassets */; };
+		55005D4816D9FD98FCD6A333 /* WidgetReloader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61DA664F516C84E197D718F0 /* WidgetReloader.swift */; };
+		58BF05EE695451061BF0B2BC /* CaptureViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D7DA6578E46816D521E42E /* CaptureViewModel.swift */; };
+		5B5259FECAAD4EFF117855C0 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1544ECEF0EAB11F6CDDC8BC7 /* StatusBadge.swift */; };
+		6301C749542066066082CBB3 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BFBC192CF83552FC97A4A02 /* MainTabView.swift */; };
+		698A086365989E73B8B310C7 /* DateExtractorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF8A6980101C8D4B2798E02A /* DateExtractorTests.swift */; };
+		6A83DFEAE32B5A5440EBE8B7 /* RenewlyUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 138FD3589A36C7BB33FFDB2A /* RenewlyUITestsLaunchTests.swift */; };
+		6BC1B7693E9752D9C3D94655 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72A9BB7D91F6A98D8D69ECC9 /* Haptics.swift */; };
+		708E54057876BF91C1E72CF0 /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B98A282194C1E3B2D3165A /* PhotoPicker.swift */; };
+		7FC543AD40F5C3F15796F115 /* ScheduleEditorRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E773F4B1676A779D43395A3E /* ScheduleEditorRow.swift */; };
+		8154DA438AD845B71A26D225 /* WalletPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03BFEDC4D8BF31C541433135 /* WalletPreviewView.swift */; };
+		8359CAA1D6D52B6FC928AD0A /* PassKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1430806E12876BC98A5F9DD1 /* PassKitService.swift */; };
+		8D26D37E5809477EAAF013DC /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B43DA75DDB4DA8157CF9D50 /* OCRService.swift */; };
+		914F7338B53FCF5189023879 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BEEC4DBEA63472FD1FCEF1D /* ProfileView.swift */; };
+		9541A2E2CBFB06105FCD531E /* RenewlyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 953C39770274547C7B39700A /* RenewlyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		96D9B4A2A02DFC3000C6EC9B /* ItemListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56719F8590856C26814F1D9E /* ItemListViewModel.swift */; };
+		978EEB1A7E21392E6F367191 /* RenewlyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D22FC497162FA9EE25970A /* RenewlyApp.swift */; };
+		9E0CFFF787D65B066A599406 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1AE43B50466540E3444425 /* SampleData.swift */; };
+		A05B81D904A5D6D4B25E3467 /* RenewlyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701457BCC19DF372444573DF /* RenewlyTests.swift */; };
+		A48D0A44910D631ACAE331B0 /* RenewlyWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F159EB783F6908135998052F /* RenewlyWidget.swift */; };
+		A54EB66AF1DC5D4F52E790FC /* SharedItemStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75F22927D0D1A65BA6671759 /* SharedItemStore.swift */; };
+		A933B2F7B1122C979C8A8925 /* CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A87D09F5C651B90E4B91FF /* CaptureView.swift */; };
+		AB7C3749D47ED6A485200839 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 498FAA7C39B5188C3DCEBA69 /* ItemDetailView.swift */; };
+		B69D324947B7241EDCA21AF8 /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1223B3725654FF13086F90BE /* ItemListView.swift */; };
+		C5AC062A33E25FADB9753380 /* UrgencyLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B07AF9E7687CE3951A2213 /* UrgencyLevel.swift */; };
+		CBBAF51E1C0F8B9D823283F6 /* DueItemsIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E70620D2B611639722138257 /* DueItemsIntent.swift */; };
+		D06B6EB47B2E9E3D9CC86822 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 545959E9B76199DFE279BA19 /* KeychainService.swift */; };
+		DDBBD90CAC3C2234E2800D75 /* ItemCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8861FE2FFACEC75C137E800 /* ItemCategory.swift */; };
+		DDE758C2F6EF9FC185462664 /* RenewlyShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0479232260A34CCDBDF54CAB /* RenewlyShortcuts.swift */; };
+		E2127197BE0BE01FA624EF9E /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9951C45274AD16AB6F2BA1A1 /* AppConfig.swift */; };
+		E25A2F968BF17E0FFEDDB443 /* UrgencyRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0697DFE2C8DA6A325AEEE961 /* UrgencyRing.swift */; };
+		E7575D4ECC80863CCEC8260C /* UrgencyLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B07AF9E7687CE3951A2213 /* UrgencyLevel.swift */; };
+		EB7D6A339D0AAF1FBA0FA671 /* InlineErrorText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A33DDAC4FACD839EAE009A2 /* InlineErrorText.swift */; };
+		EDDE83904EE6E6B613A702AA /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0189ED12613B03C700BD68 /* User.swift */; };
+		F363BDB9AD08B5FCE0DF940B /* TrackableItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA0F3D07BE3977D0AC45258 /* TrackableItem.swift */; };
+		F572AEEA19330517BACD27F2 /* RenewlyWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A014E8AAB6B32CBE524CF137 /* RenewlyWidgetBundle.swift */; };
+		F76F75AC0A522647BE9CECAA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F615740F159CA3F4DA4C9015 /* Assets.xcassets */; };
+		FF65E8A0810DB87C39CCB3DF /* APIConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3C54B0B7E158AD931B7611 /* APIConfig.swift */; };
+		FFA8CC47BA8FD5B6ABA890DD /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B69322313F07B6FC34C572EA /* RootView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
-		5C2BB2C43019165A006B240F /* PBXContainerItemProxy */ = {
+		87ED1302B9CF83F40077FC17 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5C2BB2AE30191658006B240F /* Project object */;
+			containerPortal = 57986165D969C49DFB46E76C /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 5C2BB2B530191658006B240F;
+			remoteGlobalIDString = 83DC8A0BFDC0245C29C39B72;
 			remoteInfo = Renewly;
 		};
-		5C2BB2CE3019165A006B240F /* PBXContainerItemProxy */ = {
+		CC9BFCC48AC8C69B24CD3117 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 5C2BB2AE30191658006B240F /* Project object */;
+			containerPortal = 57986165D969C49DFB46E76C /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 5C2BB2B530191658006B240F;
+			remoteGlobalIDString = 83DC8A0BFDC0245C29C39B72;
 			remoteInfo = Renewly;
+		};
+		E968F37C2E28D1B8A855B49A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 57986165D969C49DFB46E76C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0694C7B2317D7CC907DE048F;
+			remoteInfo = RenewlyWidgetExtension;
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		AC168922E69508F8150F4D31 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9541A2E2CBFB06105FCD531E /* RenewlyWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
-		5C2BB2B630191658006B240F /* Renewly.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Renewly.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		5C2BB2C33019165A006B240F /* RenewlyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RenewlyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		5C2BB2CD3019165A006B240F /* RenewlyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RenewlyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		03B98A282194C1E3B2D3165A /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPicker.swift; sourceTree = "<group>"; };
+		03BFEDC4D8BF31C541433135 /* WalletPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletPreviewView.swift; sourceTree = "<group>"; };
+		0479232260A34CCDBDF54CAB /* RenewlyShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyShortcuts.swift; sourceTree = "<group>"; };
+		0697DFE2C8DA6A325AEEE961 /* UrgencyRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgencyRing.swift; sourceTree = "<group>"; };
+		0BEEC4DBEA63472FD1FCEF1D /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		1223B3725654FF13086F90BE /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+		138FD3589A36C7BB33FFDB2A /* RenewlyUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		1430806E12876BC98A5F9DD1 /* PassKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassKitService.swift; sourceTree = "<group>"; };
+		1544ECEF0EAB11F6CDDC8BC7 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		1A3C54B0B7E158AD931B7611 /* APIConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfig.swift; sourceTree = "<group>"; };
+		1BFBC192CF83552FC97A4A02 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		21B07AF9E7687CE3951A2213 /* UrgencyLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgencyLevel.swift; sourceTree = "<group>"; };
+		2C0BA2C362EA73F7D3F138D1 /* ItemCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemCard.swift; sourceTree = "<group>"; };
+		2C120936C82DF75E9EC031FC /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		2F3871816ABFC3969A073524 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		498FAA7C39B5188C3DCEBA69 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		545959E9B76199DFE279BA19 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		56719F8590856C26814F1D9E /* ItemListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListViewModel.swift; sourceTree = "<group>"; };
+		5BBECA39181BA3A0AA91990F /* Renewly.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Renewly.entitlements; sourceTree = "<group>"; };
+		61DA664F516C84E197D718F0 /* WidgetReloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetReloader.swift; sourceTree = "<group>"; };
+		630BBFA35EFDD37C6E77AF55 /* ScheduleViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewModelTests.swift; sourceTree = "<group>"; };
+		647A76770AE16F67B0B2E1B9 /* RenewlyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RenewlyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		68762634AC34F8304D6B1DA3 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		6FA0F3D07BE3977D0AC45258 /* TrackableItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackableItem.swift; sourceTree = "<group>"; };
+		701457BCC19DF372444573DF /* RenewlyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyTests.swift; sourceTree = "<group>"; };
+		72A9BB7D91F6A98D8D69ECC9 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		74B29A69A2784DC9DF334D43 /* RenewlyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyUITests.swift; sourceTree = "<group>"; };
+		75F22927D0D1A65BA6671759 /* SharedItemStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedItemStore.swift; sourceTree = "<group>"; };
+		786DC31F5CF39778ACEA44A7 /* ScheduleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewModel.swift; sourceTree = "<group>"; };
+		8A1AE43B50466540E3444425 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		8A33DDAC4FACD839EAE009A2 /* InlineErrorText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InlineErrorText.swift; sourceTree = "<group>"; };
+		8A85F87452BAE803E4AB7E49 /* UrgencyLevelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgencyLevelTests.swift; sourceTree = "<group>"; };
+		953C39770274547C7B39700A /* RenewlyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RenewlyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9951C45274AD16AB6F2BA1A1 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		9B43DA75DDB4DA8157CF9D50 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		A014E8AAB6B32CBE524CF137 /* RenewlyWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyWidgetBundle.swift; sourceTree = "<group>"; };
+		A4E73B9EDE600DC52731DDED /* ItemListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListViewModelTests.swift; sourceTree = "<group>"; };
+		AC2E7674859AB2E59AE0E734 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		B69322313F07B6FC34C572EA /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B8A87D09F5C651B90E4B91FF /* CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureView.swift; sourceTree = "<group>"; };
+		BC5A0F025E4F575AC0AE11E6 /* RenewlyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RenewlyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4D7DA6578E46816D521E42E /* CaptureViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureViewModel.swift; sourceTree = "<group>"; };
+		C63E8C9E80C35DFDC1E611FC /* ScheduleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleView.swift; sourceTree = "<group>"; };
+		CA0189ED12613B03C700BD68 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		DB4997058CA51A996CD20BD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DEEC49A642E219B8E895F49F /* Renewy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Renewy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E18C8C29BC71C1451D10CABC /* RenewlyWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RenewlyWidget.entitlements; sourceTree = "<group>"; };
+		E70620D2B611639722138257 /* DueItemsIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DueItemsIntent.swift; sourceTree = "<group>"; };
+		E773F4B1676A779D43395A3E /* ScheduleEditorRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleEditorRow.swift; sourceTree = "<group>"; };
+		EFE76EAB44FEC61E9944F095 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		F159EB783F6908135998052F /* RenewlyWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyWidget.swift; sourceTree = "<group>"; };
+		F615740F159CA3F4DA4C9015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F8861FE2FFACEC75C137E800 /* ItemCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemCategory.swift; sourceTree = "<group>"; };
+		F8D22FC497162FA9EE25970A /* RenewlyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenewlyApp.swift; sourceTree = "<group>"; };
+		FF8A6980101C8D4B2798E02A /* DateExtractorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtractorTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		5C2BB2B830191658006B240F /* Renewly */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
+/* Begin PBXGroup section */
+		0B5CD3E225BFAE5585E5E7AD /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				72A9BB7D91F6A98D8D69ECC9 /* Haptics.swift */,
+				8A1AE43B50466540E3444425 /* SampleData.swift */,
+				2F3871816ABFC3969A073524 /* Theme.swift */,
+				21B07AF9E7687CE3951A2213 /* UrgencyLevel.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		0EE6AFFD9ACCEA39575B41A0 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				B8A87D09F5C651B90E4B91FF /* CaptureView.swift */,
+				03B98A282194C1E3B2D3165A /* PhotoPicker.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		114464C082140E014564676B /* Renewly */ = {
+			isa = PBXGroup;
+			children = (
+				F615740F159CA3F4DA4C9015 /* Assets.xcassets */,
+				5BBECA39181BA3A0AA91990F /* Renewly.entitlements */,
+				F8D22FC497162FA9EE25970A /* RenewlyApp.swift */,
+				B360C03491DAB98CBBC592CE /* Intents */,
+				8B9B63FF58ED90052475A668 /* Models */,
+				4B7D2CA23D0518BFEC0CF2D8 /* Networking */,
+				80B396B8BF92C97B2AFE576B /* Services */,
+				A4BB127EBB4284DA63E72846 /* Shared */,
+				0B5CD3E225BFAE5585E5E7AD /* Support */,
+				60C4391ED2C4A6606189094D /* ViewModels */,
+				F2F41A8535FF8B218B980455 /* Views */,
+			);
 			path = Renewly;
 			sourceTree = "<group>";
 		};
-		5C2BB2C63019165A006B240F /* RenewlyTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
+		3E2C8F76E81A0999C3663A94 /* Categories */ = {
+			isa = PBXGroup;
+			children = (
+				E773F4B1676A779D43395A3E /* ScheduleEditorRow.swift */,
+				C63E8C9E80C35DFDC1E611FC /* ScheduleView.swift */,
+			);
+			path = Categories;
+			sourceTree = "<group>";
+		};
+		3E8B285E87BA1F4010B1271C /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				68762634AC34F8304D6B1DA3 /* AuthView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		43B4CDDBBDD109A55081B63F /* RenewlyWidget */ = {
+			isa = PBXGroup;
+			children = (
+				DB4997058CA51A996CD20BD4 /* Info.plist */,
+				E18C8C29BC71C1451D10CABC /* RenewlyWidget.entitlements */,
+				F159EB783F6908135998052F /* RenewlyWidget.swift */,
+				A014E8AAB6B32CBE524CF137 /* RenewlyWidgetBundle.swift */,
+			);
+			path = RenewlyWidget;
+			sourceTree = "<group>";
+		};
+		4B7D2CA23D0518BFEC0CF2D8 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				1A3C54B0B7E158AD931B7611 /* APIConfig.swift */,
+				EFE76EAB44FEC61E9944F095 /* APIError.swift */,
+				9951C45274AD16AB6F2BA1A1 /* AppConfig.swift */,
+				AC2E7674859AB2E59AE0E734 /* NetworkService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		60C4391ED2C4A6606189094D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C4D7DA6578E46816D521E42E /* CaptureViewModel.swift */,
+				56719F8590856C26814F1D9E /* ItemListViewModel.swift */,
+				786DC31F5CF39778ACEA44A7 /* ScheduleViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6FDCE145A831D3F5E4624C7B /* RenewlyTests */ = {
+			isa = PBXGroup;
+			children = (
+				FF8A6980101C8D4B2798E02A /* DateExtractorTests.swift */,
+				A4E73B9EDE600DC52731DDED /* ItemListViewModelTests.swift */,
+				701457BCC19DF372444573DF /* RenewlyTests.swift */,
+				630BBFA35EFDD37C6E77AF55 /* ScheduleViewModelTests.swift */,
+				8A85F87452BAE803E4AB7E49 /* UrgencyLevelTests.swift */,
+			);
 			path = RenewlyTests;
 			sourceTree = "<group>";
 		};
-		5C2BB2D03019165A006B240F /* RenewlyUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RenewlyUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
-/* Begin PBXFrameworksBuildPhase section */
-		5C2BB2B330191658006B240F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5C2BB2C03019165A006B240F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5C2BB2CA3019165A006B240F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
-/* Begin PBXGroup section */
-		5C2BB2AD30191658006B240F = {
+		80B396B8BF92C97B2AFE576B /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				5C2BB2B830191658006B240F /* Renewly */,
-				5C2BB2C63019165A006B240F /* RenewlyTests */,
-				5C2BB2D03019165A006B240F /* RenewlyUITests */,
-				5C2BB2B730191658006B240F /* Products */,
+				2C120936C82DF75E9EC031FC /* AuthService.swift */,
+				545959E9B76199DFE279BA19 /* KeychainService.swift */,
+				9B43DA75DDB4DA8157CF9D50 /* OCRService.swift */,
+				1430806E12876BC98A5F9DD1 /* PassKitService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8694FB2A95D650D212D6E0C9 = {
+			isa = PBXGroup;
+			children = (
+				114464C082140E014564676B /* Renewly */,
+				6FDCE145A831D3F5E4624C7B /* RenewlyTests */,
+				F319C760E3252A7A93DB3FEA /* RenewlyUITests */,
+				43B4CDDBBDD109A55081B63F /* RenewlyWidget */,
+				962CEAA75FD91460DE8BFA99 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		5C2BB2B730191658006B240F /* Products */ = {
+		8B9B63FF58ED90052475A668 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				5C2BB2B630191658006B240F /* Renewly.app */,
-				5C2BB2C33019165A006B240F /* RenewlyTests.xctest */,
-				5C2BB2CD3019165A006B240F /* RenewlyUITests.xctest */,
+				F8861FE2FFACEC75C137E800 /* ItemCategory.swift */,
+				6FA0F3D07BE3977D0AC45258 /* TrackableItem.swift */,
+				CA0189ED12613B03C700BD68 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		962CEAA75FD91460DE8BFA99 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC5A0F025E4F575AC0AE11E6 /* RenewlyTests.xctest */,
+				647A76770AE16F67B0B2E1B9 /* RenewlyUITests.xctest */,
+				953C39770274547C7B39700A /* RenewlyWidget.appex */,
+				DEEC49A642E219B8E895F49F /* Renewy.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9FF1B2CB5D7F2CBADA1061A2 /* Items */ = {
+			isa = PBXGroup;
+			children = (
+				2C0BA2C362EA73F7D3F138D1 /* ItemCard.swift */,
+				498FAA7C39B5188C3DCEBA69 /* ItemDetailView.swift */,
+				1223B3725654FF13086F90BE /* ItemListView.swift */,
+				03BFEDC4D8BF31C541433135 /* WalletPreviewView.swift */,
+			);
+			path = Items;
+			sourceTree = "<group>";
+		};
+		A4BB127EBB4284DA63E72846 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				75F22927D0D1A65BA6671759 /* SharedItemStore.swift */,
+				61DA664F516C84E197D718F0 /* WidgetReloader.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AC4BE869DD3198AACA0E3D68 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8A33DDAC4FACD839EAE009A2 /* InlineErrorText.swift */,
+				1544ECEF0EAB11F6CDDC8BC7 /* StatusBadge.swift */,
+				0697DFE2C8DA6A325AEEE961 /* UrgencyRing.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B360C03491DAB98CBBC592CE /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				E70620D2B611639722138257 /* DueItemsIntent.swift */,
+				0479232260A34CCDBDF54CAB /* RenewlyShortcuts.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		D158F225AE52A8E358ADBC52 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				1BFBC192CF83552FC97A4A02 /* MainTabView.swift */,
+				0BEEC4DBEA63472FD1FCEF1D /* ProfileView.swift */,
+				B69322313F07B6FC34C572EA /* RootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		F2F41A8535FF8B218B980455 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3E8B285E87BA1F4010B1271C /* Auth */,
+				0EE6AFFD9ACCEA39575B41A0 /* Capture */,
+				3E2C8F76E81A0999C3663A94 /* Categories */,
+				9FF1B2CB5D7F2CBADA1061A2 /* Items */,
+				D158F225AE52A8E358ADBC52 /* Root */,
+				AC4BE869DD3198AACA0E3D68 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F319C760E3252A7A93DB3FEA /* RenewlyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				74B29A69A2784DC9DF334D43 /* RenewlyUITests.swift */,
+				138FD3589A36C7BB33FFDB2A /* RenewlyUITestsLaunchTests.swift */,
+			);
+			path = RenewlyUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5C2BB2B530191658006B240F /* Renewly */ = {
+		0694C7B2317D7CC907DE048F /* RenewlyWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5C2BB2D73019165A006B240F /* Build configuration list for PBXNativeTarget "Renewly" */;
+			buildConfigurationList = 369EAFAD155361FA9BDCAA42 /* Build configuration list for PBXNativeTarget "RenewlyWidgetExtension" */;
 			buildPhases = (
-				5C2BB2B230191658006B240F /* Sources */,
-				5C2BB2B330191658006B240F /* Frameworks */,
-				5C2BB2B430191658006B240F /* Resources */,
+				94BDBD605F73B71E9D8EA1EE /* Sources */,
+				3929A74D98D71750FEA5FBF1 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				5C2BB2B830191658006B240F /* Renewly */,
-			);
-			name = Renewly;
+			name = RenewlyWidgetExtension;
 			packageProductDependencies = (
 			);
-			productName = Renewly;
-			productReference = 5C2BB2B630191658006B240F /* Renewly.app */;
-			productType = "com.apple.product-type.application";
+			productName = RenewlyWidgetExtension;
+			productReference = 953C39770274547C7B39700A /* RenewlyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
-		5C2BB2C23019165A006B240F /* RenewlyTests */ = {
+		567ECF01B07FC343BCE9FD85 /* RenewlyUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5C2BB2DA3019165A006B240F /* Build configuration list for PBXNativeTarget "RenewlyTests" */;
+			buildConfigurationList = 8CE21E2A3A5851D462C3D20C /* Build configuration list for PBXNativeTarget "RenewlyUITests" */;
 			buildPhases = (
-				5C2BB2BF3019165A006B240F /* Sources */,
-				5C2BB2C03019165A006B240F /* Frameworks */,
-				5C2BB2C13019165A006B240F /* Resources */,
+				A89BC71AEA00CE85DB404353 /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				5C2BB2C53019165A006B240F /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5C2BB2C63019165A006B240F /* RenewlyTests */,
-			);
-			name = RenewlyTests;
-			packageProductDependencies = (
-			);
-			productName = RenewlyTests;
-			productReference = 5C2BB2C33019165A006B240F /* RenewlyTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		5C2BB2CC3019165A006B240F /* RenewlyUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 5C2BB2DD3019165A006B240F /* Build configuration list for PBXNativeTarget "RenewlyUITests" */;
-			buildPhases = (
-				5C2BB2C93019165A006B240F /* Sources */,
-				5C2BB2CA3019165A006B240F /* Frameworks */,
-				5C2BB2CB3019165A006B240F /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				5C2BB2CF3019165A006B240F /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5C2BB2D03019165A006B240F /* RenewlyUITests */,
+				AA621C302FD9BD202114B88C /* PBXTargetDependency */,
 			);
 			name = RenewlyUITests;
 			packageProductDependencies = (
 			);
 			productName = RenewlyUITests;
-			productReference = 5C2BB2CD3019165A006B240F /* RenewlyUITests.xctest */;
+			productReference = 647A76770AE16F67B0B2E1B9 /* RenewlyUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		83DC8A0BFDC0245C29C39B72 /* Renewly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C2C933984B5DBF9C770F584D /* Build configuration list for PBXNativeTarget "Renewly" */;
+			buildPhases = (
+				AF09F0CB21BA66B2C8A02D9A /* Sources */,
+				394C204691C257F1737863C3 /* Resources */,
+				AC168922E69508F8150F4D31 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				95FA165CC400754FA8693604 /* PBXTargetDependency */,
+			);
+			name = Renewly;
+			packageProductDependencies = (
+			);
+			productName = Renewly;
+			productReference = DEEC49A642E219B8E895F49F /* Renewy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		984062F3A06A383ACC15000A /* RenewlyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A98E6789DD42058E8C11E37E /* Build configuration list for PBXNativeTarget "RenewlyTests" */;
+			buildPhases = (
+				B4464B73D7009A16FC288E46 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2F235CC06139D238C7ACA45C /* PBXTargetDependency */,
+			);
+			name = RenewlyTests;
+			packageProductDependencies = (
+			);
+			productName = RenewlyTests;
+			productReference = BC5A0F025E4F575AC0AE11E6 /* RenewlyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		5C2BB2AE30191658006B240F /* Project object */ = {
+		57986165D969C49DFB46E76C /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2660;
-				LastUpgradeCheck = 2660;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					5C2BB2B530191658006B240F = {
-						CreatedOnToolsVersion = 26.6;
+					0694C7B2317D7CC907DE048F = {
+						DevelopmentTeam = KY4XDK75RG;
+						ProvisioningStyle = Automatic;
 					};
-					5C2BB2C23019165A006B240F = {
-						CreatedOnToolsVersion = 26.6;
-						TestTargetID = 5C2BB2B530191658006B240F;
+					567ECF01B07FC343BCE9FD85 = {
+						DevelopmentTeam = KY4XDK75RG;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 83DC8A0BFDC0245C29C39B72;
 					};
-					5C2BB2CC3019165A006B240F = {
-						CreatedOnToolsVersion = 26.6;
-						TestTargetID = 5C2BB2B530191658006B240F;
+					83DC8A0BFDC0245C29C39B72 = {
+						DevelopmentTeam = KY4XDK75RG;
+						ProvisioningStyle = Automatic;
+					};
+					984062F3A06A383ACC15000A = {
+						DevelopmentTeam = KY4XDK75RG;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = 5C2BB2B130191658006B240F /* Build configuration list for PBXProject "Renewly" */;
+			buildConfigurationList = 47338B137ED13775FDB262D7 /* Build configuration list for PBXProject "Renewly" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 5C2BB2AD30191658006B240F;
+			mainGroup = 8694FB2A95D650D212D6E0C9;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 5C2BB2B730191658006B240F /* Products */;
+			productRefGroup = 962CEAA75FD91460DE8BFA99 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5C2BB2B530191658006B240F /* Renewly */,
-				5C2BB2C23019165A006B240F /* RenewlyTests */,
-				5C2BB2CC3019165A006B240F /* RenewlyUITests */,
+				83DC8A0BFDC0245C29C39B72 /* Renewly */,
+				0694C7B2317D7CC907DE048F /* RenewlyWidgetExtension */,
+				984062F3A06A383ACC15000A /* RenewlyTests */,
+				567ECF01B07FC343BCE9FD85 /* RenewlyUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		5C2BB2B430191658006B240F /* Resources */ = {
+		3929A74D98D71750FEA5FBF1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				54F4D4110BF9E126BB960607 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5C2BB2C13019165A006B240F /* Resources */ = {
+		394C204691C257F1737863C3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5C2BB2CB3019165A006B240F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
+				F76F75AC0A522647BE9CECAA /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		5C2BB2B230191658006B240F /* Sources */ = {
+		94BDBD605F73B71E9D8EA1EE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A48D0A44910D631ACAE331B0 /* RenewlyWidget.swift in Sources */,
+				F572AEEA19330517BACD27F2 /* RenewlyWidgetBundle.swift in Sources */,
+				4BD19090E04C9648DE19617F /* SharedItemStore.swift in Sources */,
+				16B78C5708A66F94E6EA69F1 /* Theme.swift in Sources */,
+				F363BDB9AD08B5FCE0DF940B /* TrackableItem.swift in Sources */,
+				C5AC062A33E25FADB9753380 /* UrgencyLevel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5C2BB2BF3019165A006B240F /* Sources */ = {
+		A89BC71AEA00CE85DB404353 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				166305C8EE1826C1B9E90CF9 /* RenewlyUITests.swift in Sources */,
+				6A83DFEAE32B5A5440EBE8B7 /* RenewlyUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5C2BB2C93019165A006B240F /* Sources */ = {
+		AF09F0CB21BA66B2C8A02D9A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FF65E8A0810DB87C39CCB3DF /* APIConfig.swift in Sources */,
+				4D9EA8507D594D58E287B4BF /* APIError.swift in Sources */,
+				E2127197BE0BE01FA624EF9E /* AppConfig.swift in Sources */,
+				09AD317A19741EC4097B5507 /* AuthService.swift in Sources */,
+				4C215CE7C8491BEDCE7A59A6 /* AuthView.swift in Sources */,
+				A933B2F7B1122C979C8A8925 /* CaptureView.swift in Sources */,
+				58BF05EE695451061BF0B2BC /* CaptureViewModel.swift in Sources */,
+				CBBAF51E1C0F8B9D823283F6 /* DueItemsIntent.swift in Sources */,
+				6BC1B7693E9752D9C3D94655 /* Haptics.swift in Sources */,
+				EB7D6A339D0AAF1FBA0FA671 /* InlineErrorText.swift in Sources */,
+				232933204E77B1F9FCE94B18 /* ItemCard.swift in Sources */,
+				DDBBD90CAC3C2234E2800D75 /* ItemCategory.swift in Sources */,
+				AB7C3749D47ED6A485200839 /* ItemDetailView.swift in Sources */,
+				B69D324947B7241EDCA21AF8 /* ItemListView.swift in Sources */,
+				96D9B4A2A02DFC3000C6EC9B /* ItemListViewModel.swift in Sources */,
+				D06B6EB47B2E9E3D9CC86822 /* KeychainService.swift in Sources */,
+				6301C749542066066082CBB3 /* MainTabView.swift in Sources */,
+				4F13654C25FBD134D0B145A8 /* NetworkService.swift in Sources */,
+				8D26D37E5809477EAAF013DC /* OCRService.swift in Sources */,
+				8359CAA1D6D52B6FC928AD0A /* PassKitService.swift in Sources */,
+				708E54057876BF91C1E72CF0 /* PhotoPicker.swift in Sources */,
+				914F7338B53FCF5189023879 /* ProfileView.swift in Sources */,
+				978EEB1A7E21392E6F367191 /* RenewlyApp.swift in Sources */,
+				DDE758C2F6EF9FC185462664 /* RenewlyShortcuts.swift in Sources */,
+				FFA8CC47BA8FD5B6ABA890DD /* RootView.swift in Sources */,
+				9E0CFFF787D65B066A599406 /* SampleData.swift in Sources */,
+				7FC543AD40F5C3F15796F115 /* ScheduleEditorRow.swift in Sources */,
+				0D199C4A6BADB62FC7BE4231 /* ScheduleView.swift in Sources */,
+				318840E0A431FA3776F8F8FC /* ScheduleViewModel.swift in Sources */,
+				A54EB66AF1DC5D4F52E790FC /* SharedItemStore.swift in Sources */,
+				5B5259FECAAD4EFF117855C0 /* StatusBadge.swift in Sources */,
+				5014532861610B63FD30C328 /* Theme.swift in Sources */,
+				23EAD6832664E551B3EE6F69 /* TrackableItem.swift in Sources */,
+				E7575D4ECC80863CCEC8260C /* UrgencyLevel.swift in Sources */,
+				E25A2F968BF17E0FFEDDB443 /* UrgencyRing.swift in Sources */,
+				EDDE83904EE6E6B613A702AA /* User.swift in Sources */,
+				8154DA438AD845B71A26D225 /* WalletPreviewView.swift in Sources */,
+				55005D4816D9FD98FCD6A333 /* WidgetReloader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4464B73D7009A16FC288E46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				698A086365989E73B8B310C7 /* DateExtractorTests.swift in Sources */,
+				20331F2D1D710D6F4562B4D0 /* ItemListViewModelTests.swift in Sources */,
+				A05B81D904A5D6D4B25E3467 /* RenewlyTests.swift in Sources */,
+				53DE82F9D14FE50A6502EBAC /* ScheduleViewModelTests.swift in Sources */,
+				44853A94CE30889D38DE8750 /* UrgencyLevelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		5C2BB2C53019165A006B240F /* PBXTargetDependency */ = {
+		2F235CC06139D238C7ACA45C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5C2BB2B530191658006B240F /* Renewly */;
-			targetProxy = 5C2BB2C43019165A006B240F /* PBXContainerItemProxy */;
+			target = 83DC8A0BFDC0245C29C39B72 /* Renewly */;
+			targetProxy = 87ED1302B9CF83F40077FC17 /* PBXContainerItemProxy */;
 		};
-		5C2BB2CF3019165A006B240F /* PBXTargetDependency */ = {
+		95FA165CC400754FA8693604 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5C2BB2B530191658006B240F /* Renewly */;
-			targetProxy = 5C2BB2CE3019165A006B240F /* PBXContainerItemProxy */;
+			target = 0694C7B2317D7CC907DE048F /* RenewlyWidgetExtension */;
+			targetProxy = E968F37C2E28D1B8A855B49A /* PBXContainerItemProxy */;
+		};
+		AA621C302FD9BD202114B88C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83DC8A0BFDC0245C29C39B72 /* Renewly */;
+			targetProxy = CC9BFCC48AC8C69B24CD3117 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		5C2BB2D53019165A006B240F /* Debug */ = {
+		2A5273737960F81B0C3BF9AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RenewlyWidget/RenewlyWidget.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RenewlyWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Renewly;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly.RenewlyWidget;
+				PRODUCT_NAME = RenewlyWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		36A5A9CCD80AD55339701EBF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Renewly/Renewly.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly;
+				PRODUCT_NAME = Renewy;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6B6836E6476509729EB16A70 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Renewy.app/Renewy";
+			};
+			name = Release;
+		};
+		72A72938915D0A2F867DAD93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Renewly;
+			};
+			name = Debug;
+		};
+		818104C505B0944E63C5DA3E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -302,19 +735,20 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = KY4XDK75RG;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
 					"$(inherited)",
+					"DEBUG=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -323,24 +757,109 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		5C2BB2D63019165A006B240F /* Release */ = {
+		8D7D26441EA6A23B320814C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Renewly/Renewly.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly;
+				PRODUCT_NAME = Renewy;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		908985C674AD303B2BEAD019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = RenewlyWidget/RenewlyWidget.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RenewlyWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Renewly;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly.RenewlyWidget;
+				PRODUCT_NAME = RenewlyWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		92C65E1030671490373FD8B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Renewly;
+			};
+			name = Release;
+		};
+		9AACAEE39A73E7A07A4E8174 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Renewy.app/Renewy";
+			};
+			name = Debug;
+		};
+		F4393D45CC1B5E58F3074325 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -366,13 +885,14 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = KY4XDK75RG;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -381,203 +901,67 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		5C2BB2D83019165A006B240F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		5C2BB2D93019165A006B240F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.Renewly;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		5C2BB2DB3019165A006B240F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Renewly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Renewly";
-			};
-			name = Debug;
-		};
-		5C2BB2DC3019165A006B240F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Renewly.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Renewly";
-			};
-			name = Release;
-		};
-		5C2BB2DE3019165A006B240F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Renewly;
-			};
-			name = Debug;
-		};
-		5C2BB2DF3019165A006B240F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = KY4XDK75RG;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.maziazi.RenewlyUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Renewly;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5C2BB2B130191658006B240F /* Build configuration list for PBXProject "Renewly" */ = {
+		369EAFAD155361FA9BDCAA42 /* Build configuration list for PBXNativeTarget "RenewlyWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				5C2BB2D53019165A006B240F /* Debug */,
-				5C2BB2D63019165A006B240F /* Release */,
+				2A5273737960F81B0C3BF9AB /* Debug */,
+				908985C674AD303B2BEAD019 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		5C2BB2D73019165A006B240F /* Build configuration list for PBXNativeTarget "Renewly" */ = {
+		47338B137ED13775FDB262D7 /* Build configuration list for PBXProject "Renewly" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				5C2BB2D83019165A006B240F /* Debug */,
-				5C2BB2D93019165A006B240F /* Release */,
+				818104C505B0944E63C5DA3E /* Debug */,
+				F4393D45CC1B5E58F3074325 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		5C2BB2DA3019165A006B240F /* Build configuration list for PBXNativeTarget "RenewlyTests" */ = {
+		8CE21E2A3A5851D462C3D20C /* Build configuration list for PBXNativeTarget "RenewlyUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				5C2BB2DB3019165A006B240F /* Debug */,
-				5C2BB2DC3019165A006B240F /* Release */,
+				72A72938915D0A2F867DAD93 /* Debug */,
+				92C65E1030671490373FD8B6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		5C2BB2DD3019165A006B240F /* Build configuration list for PBXNativeTarget "RenewlyUITests" */ = {
+		A98E6789DD42058E8C11E37E /* Build configuration list for PBXNativeTarget "RenewlyTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				5C2BB2DE3019165A006B240F /* Debug */,
-				5C2BB2DF3019165A006B240F /* Release */,
+				9AACAEE39A73E7A07A4E8174 /* Debug */,
+				6B6836E6476509729EB16A70 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		C2C933984B5DBF9C770F584D /* Build configuration list for PBXNativeTarget "Renewly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D7D26441EA6A23B320814C2 /* Debug */,
+				36A5A9CCD80AD55339701EBF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 5C2BB2AE30191658006B240F /* Project object */;
+	rootObject = 57986165D969C49DFB46E76C /* Project object */;
 }

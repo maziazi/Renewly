@@ -1,0 +1,16 @@
+{
+  "id": "rw-category-list",
+  "_comment": "List categories owned by the current user, joined with their reminder schedule",
+  "resource": "category-list",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "sql_query": {
+        "query": "SELECT c.id, c.name, c.icon_symbol, c.is_system, rs.days_before FROM categories c LEFT JOIN reminder_schedules rs ON c.id = rs.category_id WHERE c.user_id = $1 ORDER BY c.is_system DESC, c.name",
+        "parameters": ["user_id"]
+      },
+      "main_returnable": true
+    }
+  ]
+}

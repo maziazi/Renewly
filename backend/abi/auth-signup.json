@@ -1,0 +1,41 @@
+{
+  "id": "rw-auth-signup",
+  "_comment": "Register a new user; seeds the 4 default categories via actionable 2",
+  "resource": "auth-signup",
+  "tokenize": {
+    "type": "JWT",
+    "algorithm": "HS256",
+    "custom_claim_fields": ["id"],
+    "encryption_key": "$ENV.JWT_SECRET_KEY",
+    "property_name": "token",
+    "expiration": 86400
+  },
+  "returnables": ["id", "email", "token"],
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "email": { "type": "EMAIL" } }, "min_length": 5, "max_length": 255 },
+        { "field": { "password": { "type": "STRING" } }, "min_length": 8, "max_length": 255 }
+      ],
+      "sql_query": {
+        "query": "INSERT INTO users (email, password) VALUES ($1, $2) RETURNING id, email",
+        "parameters": ["email", "password"]
+      },
+      "hashables": [
+        { "property": "password", "algorithm": "BCRYPT", "options": { "rounds_cost": 12, "salt": "$ENV.HASH_SALT" } }
+      ],
+      "main_returnable": true
+    },
+    {
+      "id": 2,
+      "mode": "QUERY",
+      "_comment": "Seed default categories so a new account isn't empty on first launch",
+      "sql_query": {
+        "query": "INSERT INTO categories (user_id, name, icon_symbol, is_system) VALUES ($1, 'Kendaraan', 'car.fill', TRUE), ($1, 'Identitas', 'person.text.rectangle.fill', TRUE), ($1, 'Garansi', 'shippingbox.fill', TRUE), ($1, 'Langganan', 'arrow.triangle.2.circlepath', TRUE)",
+        "parameters": ["user_id"]
+      }
+    }
+  ]
+}

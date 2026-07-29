@@ -1,0 +1,113 @@
+name: Renewly
+options:
+  bundleIdPrefix: com.maziazi
+  deploymentTarget:
+    iOS: "26.5"
+
+settings:
+  base:
+    DEVELOPMENT_TEAM: KY4XDK75RG
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+
+targets:
+  Renewly:
+    type: application
+    platform: iOS
+    productName: Renewy
+    sources:
+      - path: Renewly
+    entitlements:
+      path: Renewly/Renewly.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.maziazi.Renewly
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maziazi.Renewly
+        PRODUCT_NAME: Renewy
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ENABLE_PREVIEWS: YES
+    dependencies:
+      - target: RenewlyWidgetExtension
+        embed: true
+
+  RenewlyWidgetExtension:
+    type: app-extension
+    platform: iOS
+    productName: RenewlyWidget
+    sources:
+      - path: RenewlyWidget
+      - path: Renewly/Support/Theme.swift
+      - path: Renewly/Support/UrgencyLevel.swift
+      - path: Renewly/Shared/SharedItemStore.swift
+      - path: Renewly/Models/TrackableItem.swift
+      - path: Renewly/Assets.xcassets
+    entitlements:
+      path: RenewlyWidget/RenewlyWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.maziazi.Renewly
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maziazi.Renewly.RenewlyWidget
+        PRODUCT_NAME: RenewlyWidget
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Renewly
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ENABLE_PREVIEWS: YES
+        SKIP_INSTALL: YES
+    info:
+      path: RenewlyWidget/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+
+  RenewlyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: RenewlyTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maziazi.RenewlyTests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Renewly
+
+  RenewlyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: RenewlyUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.maziazi.RenewlyUITests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Renewly
+
+schemes:
+  Renewly:
+    build:
+      targets:
+        Renewly: all
+        RenewlyWidgetExtension: [run, test, analyze]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - RenewlyTests
+        - RenewlyUITests

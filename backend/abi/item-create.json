@@ -1,0 +1,31 @@
+{
+  "id": "rw-item-create",
+  "_comment": "Save a new trackable item. Actionable 2 writes the raw OCR text to Mongo — its shape varies per document type, which is exactly why it doesn't live in Postgres.",
+  "resource": "item-create",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "title": { "type": "STRING" } }, "min_length": 1, "max_length": 255 },
+        { "field": { "due_date": { "type": "DATE" } } },
+        { "field": { "category_id": { "type": "STRING" } }, "min_length": 1, "max_length": 64 }
+      ],
+      "sql_query": {
+        "query": "INSERT INTO trackable_items (user_id, category_id, title, due_date, encrypted_identifier_number, photo_url) VALUES ($1, $2, $3, $4, $5, $6) RETURNING id, title, due_date, category_id, status",
+        "parameters": ["user_id", "category_id", "title", "due_date", "identifier_number", "photo_url"]
+      },
+      "main_returnable": true
+    },
+    {
+      "id": 2,
+      "mode": "QUERY",
+      "_comment": "Best-effort: don't fail item creation if this write has an issue",
+      "mongo_query": {
+        "collection": "ocr_raw_log",
+        "action": "INSERT",
+        "parameters": ["item_id", "raw_ocr_text", "detected_dates", "captured_at"]
+      }
+    }
+  ]
+}

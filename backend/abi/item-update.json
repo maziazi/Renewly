@@ -1,0 +1,19 @@
+{
+  "id": "rw-item-update",
+  "_comment": "Edit an item — mainly used to correct OCR-extracted fields (FR-C4) or mark resolved/archived",
+  "resource": "item-update",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "item_id": { "type": "STRING" } }, "min_length": 1, "max_length": 64 }
+      ],
+      "sql_query": {
+        "query": "UPDATE trackable_items SET title = COALESCE($2, title), due_date = COALESCE($3, due_date), status = COALESCE($4, status), updated_at = NOW() WHERE id = $1 AND user_id = $5 RETURNING id, title, due_date, status",
+        "parameters": ["item_id", "title", "due_date", "status", "user_id"]
+      },
+      "main_returnable": true
+    }
+  ]
+}

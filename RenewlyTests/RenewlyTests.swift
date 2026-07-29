@@ -6,7 +6,7 @@
 //
 
 import Testing
-@testable import Renewly
+@testable import Renewy
 
 struct RenewlyTests {
 

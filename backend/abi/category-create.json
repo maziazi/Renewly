@@ -1,0 +1,29 @@
+{
+  "id": "rw-category-create",
+  "_comment": "User-defined category beyond the 4 seeded defaults",
+  "resource": "category-create",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "name": { "type": "STRING" } }, "min_length": 1, "max_length": 100 },
+        { "field": { "icon_symbol": { "type": "STRING" } }, "min_length": 1, "max_length": 50 }
+      ],
+      "sql_query": {
+        "query": "INSERT INTO categories (user_id, name, icon_symbol, is_system) VALUES ($1, $2, $3, FALSE) RETURNING id, name, icon_symbol",
+        "parameters": ["user_id", "name", "icon_symbol"]
+      },
+      "main_returnable": true
+    },
+    {
+      "id": 2,
+      "mode": "QUERY",
+      "_comment": "Every category needs a schedule row from day one; default mirrors the 30/7/1 pattern, editable later via schedule-set",
+      "sql_query": {
+        "query": "INSERT INTO reminder_schedules (category_id, days_before) VALUES ($1, '{30,7,1}')",
+        "parameters": ["category_id"]
+      }
+    }
+  ]
+}

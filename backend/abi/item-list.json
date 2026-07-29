@@ -1,0 +1,16 @@
+{
+  "id": "rw-item-list",
+  "_comment": "List active items with their category and reminder schedule joined in — the client needs days_before to compute urgency without a second round trip",
+  "resource": "item-list",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "sql_query": {
+        "query": "SELECT ti.id, ti.title, ti.due_date, ti.photo_url, ti.status, c.id AS category_id, c.name AS category_name, c.icon_symbol, rs.days_before FROM trackable_items ti JOIN categories c ON ti.category_id = c.id LEFT JOIN reminder_schedules rs ON c.id = rs.category_id WHERE ti.user_id = $1 AND ti.status = 'active' ORDER BY ti.due_date ASC",
+        "parameters": ["user_id"]
+      },
+      "main_returnable": true
+    }
+  ]
+}
