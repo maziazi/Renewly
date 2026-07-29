@@ -30,6 +30,40 @@ final class ScheduleViewModel {
         }
     }
 
+    /// Adds a user-defined category beyond the 4 seeded defaults —
+    /// exercises `category-create`, which also seeds a default 30/7/1
+    /// schedule row so the new category is immediately editable.
+    func createCategory(name: String, iconSymbol: String) async {
+        struct Body: Encodable {
+            let name: String
+            let iconSymbol: String
+            enum CodingKeys: String, CodingKey { case name; case iconSymbol = "icon_symbol" }
+        }
+
+        isSaving = true
+        errorMessage = nil
+        defer { isSaving = false }
+
+        if AppConfig.usesSampleData {
+            let category = ItemCategory(
+                id: "cat-\(UUID().uuidString.prefix(8))",
+                name: name, iconSymbol: iconSymbol, isSystem: false, daysBefore: [30, 7, 1]
+            )
+            categories.append(category)
+            Haptics.success()
+            return
+        }
+
+        do {
+            let category: ItemCategory = try await NetworkService.shared.request("category-create", body: Body(name: name, iconSymbol: iconSymbol))
+            categories.append(category)
+            Haptics.success()
+        } catch {
+            errorMessage = error.localizedDescription
+            Haptics.error()
+        }
+    }
+
     /// This is the call that proves the "declarative rule" claim: a
     /// category's reminder thresholds are rewritten as data via
     /// `schedule-set`, with no code change or redeploy required.

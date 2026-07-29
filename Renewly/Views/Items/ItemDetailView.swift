@@ -53,6 +53,12 @@ struct ItemDetailView: View {
             } header: {
                 Text("Details").foregroundStyle(Theme.textSecondary)
             }
+
+            Section {
+                CustomReminderSection(item: item)
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+            }
         }
         .scrollContentBackground(.hidden)
         .background(Theme.background)

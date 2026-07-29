@@ -35,4 +35,12 @@ enum Haptics {
         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
         #endif
     }
+
+    /// Opening a tile/row into detail — a lighter cue than `impact()`,
+    /// nothing is being committed yet.
+    static func selection() {
+        #if os(iOS)
+        UISelectionFeedbackGenerator().selectionChanged()
+        #endif
+    }
 }
