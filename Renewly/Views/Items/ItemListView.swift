@@ -46,7 +46,16 @@ struct ItemListView: View {
                         ForEach(viewModel.itemsByUrgency, id: \.level) { group in
                             Section {
                                 ForEach(group.items) { item in
-                                    NavigationLink(value: item) {
+                                    ZStack {
+                                        // An invisible NavigationLink drives
+                                        // the tap/navigation; its own label
+                                        // (and the disclosure chevron List
+                                        // would otherwise draw for it) stays
+                                        // empty, so the only visible chevron
+                                        // is the one drawn inside the card.
+                                        NavigationLink(value: item) { EmptyView() }
+                                            .opacity(0)
+
                                         // Urgent needs attention, so it stays
                                         // full-size. Lower tiers can hold many
                                         // items at once, so they compress into

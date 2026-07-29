@@ -40,6 +40,13 @@ struct ItemCard: View {
             Spacer(minLength: 8)
 
             UrgencyRing(daysRemaining: item.daysRemaining, urgency: item.urgency)
+
+            // Drawn here, inside the card, instead of relying on List's own
+            // disclosure accessory — that one renders outside the card as
+            // an orphaned chevron floating in the row's margin.
+            Image(systemName: "chevron.right")
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(Theme.textSecondary.opacity(0.6))
         }
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)

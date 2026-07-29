@@ -40,6 +40,13 @@ struct ItemRowCompact: View {
             Text("\(item.daysRemaining)d")
                 .font(.caption.weight(.semibold))
                 .foregroundStyle(item.urgency.color)
+
+            // Drawn here instead of relying on List's own disclosure
+            // accessory, which renders as a chevron floating outside the
+            // row's own background — see ItemCard for the same fix.
+            Image(systemName: "chevron.right")
+                .font(.caption2.weight(.semibold))
+                .foregroundStyle(Theme.textSecondary.opacity(0.5))
         }
         .padding(.vertical, 8)
         .padding(.horizontal, 12)
