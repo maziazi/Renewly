@@ -52,3 +52,4 @@ backend/pass-service/certs/*.pem
 backend/pass-service/certs/*.cer
 backend/pass-service/certs/*.p8
 backend/pass-service/.env
+backend/pass-service/*.pkpass
