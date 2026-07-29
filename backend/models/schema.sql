@@ -38,6 +38,15 @@ CREATE TABLE trackable_items (
     updated_at TIMESTAMP DEFAULT NOW()
 );
 
+-- One row per user's currently-registered device — upsert on every
+-- registerForRemoteNotifications callback, so re-login/reinstall just
+-- overwrites the stale token instead of accumulating dead ones.
+CREATE TABLE device_tokens (
+    user_id UUID PRIMARY KEY REFERENCES users(id),
+    apns_token TEXT NOT NULL,
+    updated_at TIMESTAMP DEFAULT NOW()
+);
+
 -- Four system categories seeded on signup so a new account isn't empty.
 -- INSERT INTO categories (id, user_id, name, icon_symbol, is_system) VALUES
 --   (gen_random_uuid(), $1, 'Kendaraan', 'car.fill', TRUE),

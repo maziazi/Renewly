@@ -1,0 +1,19 @@
+{
+  "id": "rw-device-token-register",
+  "_comment": "Called once by the app right after didRegisterForRemoteNotificationsWithDeviceToken fires. Upserts so re-login on the same device replaces the old token instead of duplicating.",
+  "resource": "device-token-register",
+  "actionables": [
+    {
+      "id": 1,
+      "mode": "QUERY",
+      "payload_validation": [
+        { "field": { "device_token": { "type": "STRING" } }, "min_length": 1, "max_length": 200 }
+      ],
+      "sql_query": {
+        "query": "INSERT INTO device_tokens (user_id, apns_token) VALUES ($1, $2) ON CONFLICT (user_id) DO UPDATE SET apns_token = $2, updated_at = NOW() RETURNING user_id, apns_token",
+        "parameters": ["user_id", "device_token"]
+      },
+      "main_returnable": true
+    }
+  ]
+}

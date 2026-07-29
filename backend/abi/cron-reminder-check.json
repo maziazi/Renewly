@@ -11,12 +11,12 @@
       "id": 1,
       "mode": "QUERY",
       "sql_query": {
-        "query": "SELECT ti.id, ti.title, ti.due_date, (ti.due_date - CURRENT_DATE) AS days_remaining FROM trackable_items ti JOIN reminder_schedules rs ON ti.category_id = rs.category_id WHERE ti.status = 'active' AND (ti.due_date - CURRENT_DATE) = ANY(rs.days_before)",
+        "query": "SELECT ti.id, ti.title, ti.due_date, (ti.due_date - CURRENT_DATE) AS days_remaining, dt.apns_token FROM trackable_items ti JOIN reminder_schedules rs ON ti.category_id = rs.category_id JOIN device_tokens dt ON dt.user_id = ti.user_id WHERE ti.status = 'active' AND (ti.due_date - CURRENT_DATE) = ANY(rs.days_before)",
         "parameters": []
       },
       "webhook_dispatch": {
-        "url": "$ENV.DISCORD_WEBHOOK_URL",
-        "template": "⏰ {{title}} jatuh tempo dalam {{days_remaining}} hari"
+        "url": "$ENV.PASS_SERVICE_PUSH_URL",
+        "template": "{\"device_token\": \"{{apns_token}}\", \"title\": \"Renewly\", \"body\": \"{{title}} jatuh tempo dalam {{days_remaining}} hari\"}"
       },
       "main_returnable": true
     },
