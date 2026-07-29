@@ -36,5 +36,6 @@ final class AuthService {
     private func persist(_ user: User) {
         KeychainService.saveToken(user.token)
         currentUser = user
+        Task { await PushNotificationService.registerIfPossible() }
     }
 }

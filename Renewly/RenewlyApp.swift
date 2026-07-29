@@ -9,6 +9,7 @@ import SwiftUI
 
 @main
 struct RenewlyApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @State private var authService = AuthService()
 
     var body: some Scene {
