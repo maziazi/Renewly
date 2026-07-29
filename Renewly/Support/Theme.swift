@@ -7,22 +7,23 @@ import SwiftUI
 
 /// Renewly's visual vocabulary.
 ///
-/// Direction: **personal / tactile, document-like** — Apple Wallet's card
-/// metaphor crossed with Reminders' clear urgency hierarchy. Deliberately
-/// distinct from Garntd's institutional-calm teal/gold: Renewly is a
-/// personal tool about things *you* forgot, not an institution's ledger.
+/// Direction: **warm / tactile, document-like** — a physical paper trail of
+/// stamped documents (STNK, paspor, kartu garansi), not a cold utility
+/// dashboard. `brand` reads as an official seal ink; the urgency tiers read
+/// as different stamp-ink colors, not a literal traffic light.
 enum Theme {
 
     // MARK: - Palette
 
-    /// Ink navy. Dominant color — nav tint, primary buttons, empty-state icons.
+    /// Seal-ink blue. Dominant color — nav tint, primary buttons, empty-state icons.
     static let brand = Color.accentColor
 
-    /// The three urgency tiers. These appear in small doses only — a ring,
-    /// a badge, a date string — never as a large background fill.
-    static let urgent = Color("StatusUrgent")   // < 7 days
-    static let soon = Color("StatusSoon")       // 7–30 days
-    static let safe = Color("StatusSafe")       // > 30 days
+    /// The three urgency tiers, styled as stamp-ink colors. These appear in
+    /// small doses only — a ring, a badge, a date string — never as a large
+    /// background fill.
+    static let urgent = Color("StatusUrgent")   // < 7 days — brick stamp red
+    static let soon = Color("StatusSoon")       // 7–30 days — sepia stamp amber
+    static let safe = Color("StatusSafe")       // > 30 days — forest stamp green
 
     static let background = Color("BackgroundPaper")
     static let surface = Color("SurfaceCard")
