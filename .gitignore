@@ -44,3 +44,11 @@ iOSInjectionProject/
 
 # macOS
 .DS_Store
+
+# Pass signing service
+backend/pass-service/node_modules/
+backend/pass-service/certs/*.p12
+backend/pass-service/certs/*.pem
+backend/pass-service/certs/*.cer
+backend/pass-service/certs/*.p8
+backend/pass-service/.env

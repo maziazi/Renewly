@@ -1,0 +1,17 @@
+{
+  "name": "renewly-pass-service",
+  "version": "1.0.0",
+  "description": "Signs .pkpass files for Renewly trackable items. Separate from Sub0 because pass signing needs certificate-based binary crypto that a declarative JSON backend can't express.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --env-file=.env --watch src/index.js",
+    "test": "node --env-file=.env --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "passkit-generator": "^3.3.0",
+    "apn": "^2.2.0"
+  }
+}
